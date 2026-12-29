@@ -1,0 +1,3 @@
+- Data real deyil, scripts/generate_data.py ilə yığılıb (daxili kreditdə iadə ehtimalı qəsdən yüksək qoyulub).
+- Təkrar iadə edən müştərilər hissəsinə ayrıca qrafik çəkilməyib.
+- İadə logistikası, vergi, əməkhaqqı və təmir xərcləri datada yoxdur, ona görə mənfəət rəqəmi şərtidir.
